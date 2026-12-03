@@ -2,9 +2,9 @@
 
 // Пример: de -> ‘Gutten tag!’
 
-let lang = prompt("Введите название языка (RU, EN, DE)");
+let lang = prompt("Введите название языка (RU, EN, DE):");
 
-switch (lang.toUpperCase()) {
+switch (lang?.trim().toUpperCase()) {
   case "EN":
     console.log("Hello!");
     break;
